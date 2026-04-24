@@ -1,0 +1,6 @@
+@ExamenViernesARP_HostAddress = http://localhost:5089
+
+GET {{ExamenViernesARP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
